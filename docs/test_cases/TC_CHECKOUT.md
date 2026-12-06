@@ -9,7 +9,7 @@
 
 ## 2. Test Cases List
 
-### TC_004: Successful Registered User Checkout and Order Placement
+### TC_CHECKOUT_001: Successful Registered User Checkout and Order Placement
 - **Priority:** High (Critical / Smoke Test)
 - **Pre-conditions:** 
   - User has an active account and is logged into the system (`Logged in as [Username]`).
@@ -31,7 +31,7 @@
 
 ---
 
-### TC_005: Guest Checkout Restriction (Business Rule Validation)
+### TC_CHECKOUT_002: Guest Checkout Restriction (Business Rule Validation)
 - **Priority:** Medium (Negative Test / Boundary Rule)
 - **Pre-conditions:** 
   - User is **not** logged in (Guest state).
