@@ -70,7 +70,7 @@
 
 ---
 
-### TC_AUTH_005: Successful User Login (Valid Credentials)
+### TC_AUTH_005: Successful user login (valid credentials)
 - **Priority:** High (Smoke Test)
 - **Pre-conditions:** 
   - An active user account already exists in the system.
@@ -90,7 +90,7 @@
 
 ---
 
-### TC_AUTH_006: Unsuccessful Login (using wrong password / Negative Test)
+### TC_AUTH_006: Unsuccessful login (using wrong password / negative test)
 - **Priority:** Medium
 - **Pre-conditions:** User is on the Login page (`/login`).
 - **Test Data:** 
@@ -106,7 +106,7 @@
 
 ---
 
-### TC_AUTH_007: Unsuccessful Login (Using wrong email address / Negative Test)
+### TC_AUTH_007: Unsuccessful login (using wrong email address / negative test)
 - **Priority:** Medium
 - **Pre-condition:** User is on the Signup/login page
 - **Test Steps:**
@@ -120,7 +120,7 @@
 
 ---
 
-### TC_AUTH_008: Unsuccessful login (Email text box field is blank/Negative Test)
+### TC_AUTH_008: Unsuccessful login (Email text box field is blank/negative test)
 - **Priority:** Medium
 - **Pre-condition:** The user is on the Signup/login page.
 - **Test Steps:**
@@ -129,12 +129,12 @@
   3. Click on the login button.
 - **Expected Result:**
   - System denies access.
-  - Displays un error message: *"Please fill out this field"*.
+  - Displays an error message: *"Please fill out this field"*.
   - User remains on the Signup/login page.
 
 ---
 
-### TC_AUTH_009: Logout User successfully
+### TC_AUTH_009: Logout user successfully
 - **Priority:** Medium
 - **Pre-condition:** user is on the Signup/login page.
 - **Test Data:** 
